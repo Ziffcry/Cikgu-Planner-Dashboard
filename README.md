@@ -1,23 +1,23 @@
-**📊 Cikgu Planner**
+# 📊 Cikgu Planner
 
 **Primary Teacher Planning Scenarios in Malaysia**  
 Malaysia Data Innovation Talent Datathon 2026: Global Challenge
 
-**Project Overview**
+## Project Overview
 
 Cikgu Planner is an interactive Power BI dashboard developed to explore primary school teacher allocation, pupil-to-teacher ratios and hypothetical education planning scenarios across 16 Malaysian states and federal territories.
 
-The dashboard integrates official Malaysian datasets to support data-driven exploration of pupil intake and teacher allocation.
+The dashboard integrates official DOSM datasets to support data-driven education planning.
 
-**Project Objectives**
+## Project Objectives
 
-- Analyse primary school pupil-to-teacher ratios across Malaysia.
+- Analyse primary school pupil-to-teacher ratios.
 - Compare pupil enrolment and teacher distribution by state.
-- Explore potential changes in future pupil intake.
+- Explore potential changes in pupil intake.
 - Simulate teacher allocation under different staffing budgets.
 - Support data-driven education planning.
 
-**Tools & Technologies**
+## Tools & Technologies
 
 - Microsoft Power BI
 - Power Query
@@ -26,65 +26,57 @@ The dashboard integrates official Malaysian datasets to support data-driven expl
 - Data Visualization
 - What-If Scenario Analysis
 
-**Data Sources**
+## Data Sources
 
-Official Malaysian datasets from the Department of Statistics Malaysia (DOSM):
+Official datasets from the Department of Statistics Malaysia (DOSM):
 
 - Registered births
 - Primary school pupil enrolment
 - Primary school teacher counts
 
-**Dashboard Features**
+## Dashboard Features
 
 **1. Home Page**
-
-Provides an introduction to the project and interactive navigation between dashboard pages.
+- Project introduction and interactive navigation.
 
 **2. National Picture**
-
 - National pupil and teacher totals.
 - State-level pupil-to-teacher ratios.
-- Registered births by state for 2020 and 2021.
-- Interactive comparisons across states.
+- Registered births for 2020 and 2021.
 
 **3. Intake Scenarios**
-
-- Simulates potential pupil intake based on a selected proportion of registered births in 2021.
-- Explores changes in pupil totals.
-- Evaluates the impact on pupil-to-teacher ratios.
+- Simulates potential pupil intake based on 2021 registered births.
+- Evaluates changes in pupil totals and pupil-to-teacher ratios.
 
 **4. Staffing Options**
-
-- Simulates teacher allocation using a selected staffing budget.
-- Distributes teachers based on the model's allocation rule.
+- Simulates teacher allocation under different staffing budgets.
 - Compares pupil-to-teacher ratios before and after allocation.
 
-**Technical Implementation**
+## Technical Implementation
 
-- Cleaned and integrated three official datasets using Power Query.
-- Developed DAX measures for pupil-to-teacher ratio calculations.
-- Implemented interactive scenario parameters.
-- Designed visualisations for state-level comparisons and staffing analysis.
+- Integrated three official datasets using Power Query.
+- Developed custom DAX measures for ratio calculations.
+- Implemented interactive what-if scenario parameters.
+- Designed visualisations for state-level comparisons.
 
-**How to Use**
+## How to Use
 
 1. Download the Power BI (.pbix) file.
-2. Open the file using Microsoft Power BI Desktop.
+2. Open it using Microsoft Power BI Desktop.
 3. Navigate through the dashboard pages.
-4. Adjust scenario parameters and filters to explore different pupil intake and teacher allocation scenarios.
+4. Adjust filters and scenario parameters to explore the results.
 
-**Project Limitations**
+## Project Limitations
 
-The dashboard explores hypothetical planning scenarios. Scenario results are not official forecasts or government teacher allocation recommendations.
+Scenario results are hypothetical and do not represent official forecasts or government teacher allocation recommendations.
 
-**Event**
+## Event
 
-Malaysia Data Innovation Talent Datathon 2026: Global Challenge
-
+Malaysia Data Innovation Talent Datathon 2026: Global Challenge  
 14 November – 12 December 2026
 
-**Author**
+## Author
 
-Muhammad Nazif Bin Udin  
+**Muhammad Nazif Bin Udin**  
 Bachelor of Computer Science (Honours)  
 Universiti Teknologi MARA (UiTM)
