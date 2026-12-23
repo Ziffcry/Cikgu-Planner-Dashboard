@@ -11,10 +11,16 @@ The dashboard integrates official DOSM datasets to support data-driven education
 
 ## Dashboard preview
 
-![National Picture showing 11.62 pupils per teacher across Malaysia, ratios by state and registered births](docs/screenshots/national-picture.webp)
+**Home page**
+
+![Cikgu Planner navigation for National Picture, Intake Scenarios and Staffing Options](docs/screenshots/home.webp)
 
 <details>
 <summary>View the other three dashboard pages</summary>
+
+**National picture**
+
+![National Picture showing 11.62 pupils per teacher across Malaysia, ratios by state and registered births](docs/screenshots/national-picture.webp)
 
 **Intake scenarios**
 
@@ -23,10 +29,6 @@ The dashboard integrates official DOSM datasets to support data-driven education
 **Staffing options**
 
 ![Staffing Options comparing pupil-to-teacher ratios before and after allocating 350 teachers](docs/screenshots/staffing-options.webp)
-
-**Home page**
-
-![Cikgu Planner navigation for National Picture, Intake Scenarios and Staffing Options](docs/screenshots/home.webp)
 
 </details>
 
